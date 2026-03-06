@@ -1,0 +1,18 @@
+{
+  "timestamp": "20251123_220846",
+  "best_method": "cv_auto",
+  "score": 0.6323807430204436,
+  "breakdown": {
+    "coverage": 1.0,
+    "edge_alignment": 0.10793581006814515,
+    "frag_pen": 1.0,
+    "area_balance": 0.0
+  },
+  "n_polygons": 167,
+  "all_methods": {
+    "cv_auto": {
+      "score": 0.6323807430204436,
+      "n_polygons": 167
+    }
+  }
+}
