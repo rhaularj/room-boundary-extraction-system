@@ -43,8 +43,8 @@ ml_floor_plan_project/
 
 ```bash
 # Clone the repository
-git clone <repo-url>
-cd ml_floor_plan_project
+git clone (https://github.com/rhaularj/room-boundary-extraction-system)
+cd room-boundary-extraction-system
 
 # Create a virtual environment
 python -m venv .venv
